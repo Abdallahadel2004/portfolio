@@ -1,150 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qrdan - Smart Agriculture Platform | Abdallah Adel</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Qrdan is a precision agriculture application. See how Abdallah Adel built the backend, sensor pipeline, and image classification integration.">
+    <meta name="color-scheme" content="light dark">
+    <title>Qrdan | Abdallah Adel</title>
+    <script src="script.js"></script>
+    <script src="qrdan.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="qrdan.css">
 </head>
-<body>
-    <!-- Back Button -->
-    <a href="index.html" class="back-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M19 12H5M12 19l-7-7 7-7"/>
-        </svg>
-        Back to Portfolio
-    </a>
-
-    <!-- Project Hero -->
-    <section class="project-hero">
-        <div class="project-hero-content">
-            <div class="project-badge">
-                <span>📱</span> Mobile Application
-            </div>
-            <h1>Qrdan <span class="highlight">قردان</span></h1>
-            <p>
-                Smart Agriculture Platform — A comprehensive mobile app helping farmers monitor crops, 
-                track sensor data, detect diseases with AI, and manage irrigation intelligently.
-            </p>
+<body id="top" class="case-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AA</span> Abdallah Adel</a>
+            <nav class="primary-nav" aria-label="Project navigation">
+                <a href="index.html#projects"><span aria-hidden="true">←&nbsp;</span> All projects</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#screenshots">App screenshots</a>
+            </nav>
+            <button type="button" class="theme-button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-icon" aria-hidden="true"></span>
+            </button>
         </div>
-    </section>
+    </header>
 
-    <!-- Screenshots Section -->
-    <section class="screenshots-section">
-        <div class="section-header">
-            <p class="section-tag">App Screens</p>
-            <h2 class="section-title">Application Screenshots</h2>
+    <main id="main" tabindex="-1">
+        <section class="case-hero shell" aria-labelledby="case-heading">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="hero-blob hero-blob-1"></span>
+                <span class="hero-blob hero-blob-2"></span>
+                <span class="hero-grid"></span>
+            </div>
+            <div class="case-hero-copy">
+                <p class="project-context hero-fade">B.Sc. graduation project · Backend development</p>
+                <h1 id="case-heading" class="case-title-in">Qrdan <bdi lang="ar" dir="rtl">قردان</bdi></h1>
+                <p class="case-subtitle hero-fade">Precision Agriculture Application</p>
+                <p class="case-deck hero-fade">Qrdan helps farmers monitor field conditions, detect wheat disease from images, and manage irrigation through one mobile app. I built the backend that connects farm sensors, camera uploads, and AI predictions.</p>
+                <div class="actions hero-fade">
+                    <a class="button button-primary" data-magnetic href="#screenshots">View app screenshots <span aria-hidden="true">↓</span></a>
+                    <a class="button button-outline" data-magnetic href="https://github.com/Abdallahadel2004/Qrdan">View repository <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <div class="project-media qrdan-preview case-preview">
+                <img class="qrdan-secondary" src="qrdan%20app%20images/qrdan/5.jpeg" width="720" height="1600" alt="Qrdan crop and nutrient reports screen">
+                <img class="qrdan-primary" src="qrdan%20app%20images/qrdan/3.jpeg" width="720" height="1600" alt="Qrdan farm monitoring dashboard" fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="shell section-band" aria-labelledby="contribution-heading">
+            <div class="section-layout" data-reveal>
+                <h2 id="contribution-heading">What I built</h2>
+                <div class="section-copy">
+                    <p class="lead">One API for farm data, disease alerts, and irrigation controls.</p>
+                    <p>I built 20 Laravel routes and 13 Eloquent models with Sanctum authentication. The API organizes farms into sectors, validates incoming IoT data, and stores readings for nutrient reports and irrigation decisions. The mobile upload pipeline accepts up to 200 camera images per sector per day.</p>
+                    <p>I integrated a FastAPI and TensorFlow service that classifies wheat images across 14 disease and health classes, including rust, Septoria blotch, powdery mildew, and aphid infestation. The backend uses crop growth stages to return treatment recommendations and preventive tasks. It also exposes soil and weather data for irrigation control.</p>
+                    <p class="case-result">Deployed on Hostinger. Top 5 at the ULTIMATE Academy Hackathon, with a prize of EGP 5,000.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture" class="shell section-band" aria-labelledby="architecture-heading">
+            <div class="section-layout" data-reveal>
+                <div>
+                    <h2 id="architecture-heading">Architecture</h2>
+                    <ul class="tags case-tags" aria-label="Technologies">
+                        <li>Laravel 11</li><li>FastAPI</li><li>TensorFlow</li><li>MySQL</li><li>Sanctum</li><li>Flutter</li><li>IoT sensors</li>
+                    </ul>
+                </div>
+                <dl class="architecture" data-stagger>
+                    <div><dt>Farm sensors and cameras</dt><dd>Collect six readings per sector, including nitrogen, phosphorus, potassium, humidity, and rainfall, alongside images from camera towers.</dd></div>
+                    <div><dt>Laravel REST API</dt><dd>Authenticates requests, validates sensor and camera uploads, and exposes data to mobile and embedded clients.</dd></div>
+                    <div><dt>FastAPI and TensorFlow</dt><dd>Classify wheat images and return predictions to the Laravel API.</dd></div>
+                    <div><dt>MySQL</dt><dd>Stores farm and sector records, telemetry, classifications, and reports.</dd></div>
+                    <div><dt>Flutter mobile app and web clients</dt><dd>Present field conditions, disease alerts, reports, and farm tasks.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="screenshots" class="shell section-band" aria-labelledby="screenshots-heading">
+            <div class="section-heading" data-reveal>
+                <h2 id="screenshots-heading">App screenshots</h2>
+                <p>Choose a screen to view it at full size.</p>
+            </div>
+            <div class="gallery" data-reveal data-stagger>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/1.jpeg" data-gallery-image aria-label="Enlarge login screenshot">
+                    <img src="qrdan%20app%20images/qrdan/1.jpeg" width="720" height="1600" loading="lazy" alt="Sign-in screen">
+                    <span>Login <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/2.jpeg" data-gallery-image aria-label="Enlarge code recovery screenshot">
+                    <img src="qrdan%20app%20images/qrdan/2.jpeg" width="720" height="1600" loading="lazy" alt="Account code recovery form">
+                    <span>Code recovery <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/3.jpeg" data-gallery-image aria-label="Enlarge dashboard screenshot">
+                    <img src="qrdan%20app%20images/qrdan/3.jpeg" width="720" height="1600" loading="lazy" alt="Farm monitoring dashboard">
+                    <span>Dashboard <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/4.jpeg" data-gallery-image aria-label="Enlarge location screenshot">
+                    <img src="qrdan%20app%20images/qrdan/4.jpeg" width="720" height="1600" loading="lazy" alt="Farm location screen">
+                    <span>Location <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/5.jpeg" data-gallery-image aria-label="Enlarge reports screenshot">
+                    <img src="qrdan%20app%20images/qrdan/5.jpeg" width="720" height="1600" loading="lazy" alt="Crop and nutrient reports screen">
+                    <span>Reports <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/6.jpeg" data-gallery-image aria-label="Enlarge tasks screenshot">
+                    <img src="qrdan%20app%20images/qrdan/6.jpeg" width="720" height="1600" loading="lazy" alt="Farm tasks screen">
+                    <span>Tasks <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/7.jpeg" data-gallery-image aria-label="Enlarge notifications screenshot">
+                    <img src="qrdan%20app%20images/qrdan/7.jpeg" width="720" height="1600" loading="lazy" alt="Notifications list">
+                    <span>Notifications <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="gallery-item" href="qrdan%20app%20images/qrdan/8.jpeg" data-gallery-image aria-label="Enlarge profile screenshot">
+                    <img src="qrdan%20app%20images/qrdan/8.jpeg" width="720" height="1600" loading="lazy" alt="User profile screen">
+                    <span>Profile <span aria-hidden="true">↗</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <p>Backend developed by Abdallah Adel</p>
+            <a class="text-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to projects</a>
         </div>
-
-        <div class="phone-gallery">
-            <div class="phone-frame" onclick="openLightbox(0)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/1.jpeg" alt="Qrdan App - Login Screen">
-                </div>
-                <div class="phone-label">Login</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(1)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/2.jpeg" alt="Qrdan App - Code Recovery">
-                </div>
-                <div class="phone-label">Code Recovery</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(2)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/3.jpeg" alt="Qrdan App - Dashboard">
-                </div>
-                <div class="phone-label">Dashboard</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(3)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/4.jpeg" alt="Qrdan App - Location">
-                </div>
-                <div class="phone-label">Location</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(4)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/5.jpeg" alt="Qrdan App - Reports">
-                </div>
-                <div class="phone-label">Reports</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(5)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/6.jpeg" alt="Qrdan App - Tasks">
-                </div>
-                <div class="phone-label">Tasks</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(6)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/7.jpeg" alt="Qrdan App - Notifications">
-                </div>
-                <div class="phone-label">Notifications</div>
-            </div>
-
-            <div class="phone-frame" onclick="openLightbox(7)">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <img src="qrdan app images/qrdan/8.jpeg" alt="Qrdan App - Profile">
-                </div>
-                <div class="phone-label">Profile</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Tech Stack -->
-    <section class="tech-section">
-        <div class="tech-content">
-            <div class="section-header">
-                <p class="section-tag">Built With</p>
-                <h2 class="section-title">Technology Stack</h2>
-            </div>
-            <div class="tech-grid">
-                <span class="tech-badge">⚙️ Laravel 11</span>
-                <span class="tech-badge">⚡ FastAPI</span>
-                <span class="tech-badge">🧠 TensorFlow</span>
-                <span class="tech-badge">🐬 MySQL</span>
-                <span class="tech-badge">📡 IoT Sensors</span>
-                <span class="tech-badge">🔌 REST API</span>
-                <span class="tech-badge">📱 Flutter</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p class="footer-text">
-            Backend developed by Abdallah Adel
-        </p>
     </footer>
 
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" onclick="closeLightbox()">×</button>
-        <button class="lightbox-nav lightbox-prev" onclick="prevImage()">‹</button>
-        <div class="lightbox-content">
-            <div class="lightbox-screen">
-                <img id="lightbox-img" src="" alt="Qrdan App Screenshot">
-            </div>
+    <dialog class="lightbox" aria-label="Qrdan app screenshots">
+        <div class="lightbox-frame">
+            <button class="lightbox-button lightbox-close" type="button" aria-label="Close image viewer" data-gallery-close autofocus>×</button>
+            <button class="lightbox-button" type="button" aria-label="Previous screenshot" data-gallery-previous>←</button>
+            <figure>
+                <img alt="">
+                <figcaption aria-live="polite"></figcaption>
+            </figure>
+            <button class="lightbox-button" type="button" aria-label="Next screenshot" data-gallery-next>→</button>
         </div>
-        <button class="lightbox-nav lightbox-next" onclick="nextImage()">›</button>
-    </div>
-
-    <script src="qrdan.js"></script>
+    </dialog>
 </body>
 </html>
-

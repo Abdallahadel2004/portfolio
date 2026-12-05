@@ -1,403 +1,286 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdallah Adel | Backend Engineer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Abdallah Adel builds backend systems for web applications, AI assistants, and connected devices. Explore his projects and experience.">
+    <meta name="color-scheme" content="light dark">
+    <title>Abdallah Adel | Backend Software Engineer</title>
+    <script src="script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <!-- Navigation -->
-    <nav>
-        <div class="nav-container">
-            <a href="#" class="nav-logo">Abdallah Adel</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#stack">Stack</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AA</span> Abdallah Adel</a>
+            <nav class="primary-nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button type="button" class="theme-button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-icon" aria-hidden="true"></span>
+            </button>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-grid"></div>
-        <div class="hero-content">
-            <div class="hero-photo-container">
-                <img src="assets/my photo.jpeg" alt="Abdallah Adel" class="hero-photo">
+    <main id="main" tabindex="-1">
+        <section class="hero" aria-labelledby="intro-heading">
+            <div class="hero-backdrop" aria-hidden="true">
+                <span class="hero-aura hero-aura-top"></span>
+                <span class="hero-aura hero-aura-side"></span>
+                <span class="hero-grid-overlay"></span>
+                <span class="hero-spotlight"></span>
             </div>
-            <div class="hero-badge">
-                <span class="dot"></span>
-                Available for new projects
-            </div>
-            <h1>
-                Backend Engineer<br>
-                Building <span class="highlight">Production Systems</span>
-            </h1>
-            <p class="hero-subtitle">
-                I'm Abdallah Adel — I architect and build scalable backend systems, 
-                IoT pipelines, and AI-integrated platforms for real-world applications.
-            </p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M12 5v14M5 12l7 7 7-7"/>
-                    </svg>
-                    View Projects
-                </a>
-                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-            </div>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about">
-        <div class="section-header">
-            <p class="section-tag">About Me</p>
-            <h2 class="section-title">Engineering Real Solutions</h2>
-        </div>
-        <div class="about-grid">
-            <div class="about-content">
-                <p>
-                    I'm a <strong>backend developer</strong> focused on building production-grade systems 
-                    that handle real data, real users, and real constraints. My work spans from 
-                    <strong>RESTful APIs</strong> to <strong>IoT data pipelines</strong> and 
-                    <strong>AI model integration</strong>.
-                </p>
-                <p>
-                    I specialize in <strong>precision agriculture systems</strong>, creating complete 
-                    solutions for farmers — from sensor data collection and camera-based disease 
-                    detection to AI predictions and smart irrigation control. Every system I build 
-                    is designed to be maintainable, scalable, and production-ready.
-                </p>
-                <p>
-                    My approach is practical: understand the problem deeply, design the architecture 
-                    carefully, and implement with attention to edge cases and failure modes. 
-                    I believe in systems that work reliably under pressure.
-                </p>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-value">Laravel 11</div>
-                        <div class="stat-label">Primary Framework</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value">IoT + AI</div>
-                        <div class="stat-label">System Integration</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value">MySQL</div>
-                        <div class="stat-label">Database Design</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value">FastAPI</div>
-                        <div class="stat-label">ML Model Serving</div>
-                    </div>
-                </div>
-            </div>
-            <div class="about-visual">
-                <div class="terminal-window">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
-                        <span class="terminal-title">abdallah@dev ~</span>
-                    </div>
-                    <div class="terminal-body">
-                        <div class="terminal-line">
-                            <span class="terminal-prompt">$</span>
-                            <span class="terminal-command"> whoami</span>
+            <div class="hero-content shell">
+                <div class="hero-photo-hit" data-tilt-zone>
+                    <div class="hero-photo-stage" data-tilt>
+                        <span class="hero-orbit-dashed" aria-hidden="true"></span>
+                        <span class="hero-orbit-ring" aria-hidden="true"></span>
+                        <div class="hero-photo-frame">
+                            <img src="assets/my%20photo.jpeg" width="354" height="324" alt="Abdallah Adel" class="hero-photo" fetchpriority="high">
+                            <span class="hero-photo-glare" aria-hidden="true"></span>
                         </div>
-                        <div class="terminal-line terminal-output">Backend Engineer</div>
-                        <div class="terminal-line">
-                            <span class="terminal-prompt">$</span>
-                            <span class="terminal-command"> cat skills.json</span>
-                        </div>
-                        <div class="terminal-line terminal-output">{</div>
-                        <div class="terminal-line terminal-output">&nbsp;&nbsp;"backend": ["Laravel", "PHP", "FastAPI"],</div>
-                        <div class="terminal-line terminal-output">&nbsp;&nbsp;"databases": ["MySQL"],</div>
-                        <div class="terminal-line terminal-output">&nbsp;&nbsp;"integration": ["IoT", "TensorFlow"],</div>
-                        <div class="terminal-line terminal-output">&nbsp;&nbsp;"deployment": ["Linux", "Hostinger"]</div>
-                        <div class="terminal-line terminal-output">}</div>
-                        <div class="terminal-line">
-                            <span class="terminal-prompt">$</span>
-                            <span class="terminal-command"> ./build-systems.sh</span>
-                            <span class="terminal-cursor"></span>
-                        </div>
+                        <span class="hero-location">Minya, Egypt</span>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <div class="section-header">
-            <p class="section-tag">Technical Skills</p>
-            <h2 class="section-title">What I Work With</h2>
-            <p class="section-desc">
-                A focused stack for building robust backend systems and integrating diverse technologies.
-            </p>
-        </div>
-        <div class="skills-container">
-            <div class="skill-category">
-                <div class="skill-icon">⚙️</div>
-                <h3>Backend Development</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Laravel 11</span>
-                    <span class="skill-tag">PHP</span>
-                    <span class="skill-tag">FastAPI</span>
-                    <span class="skill-tag">REST APIs</span>
+                <div class="hero-badge hero-fade">
+                    <span class="hero-badge-dot" aria-hidden="true"></span>
+                    <span>Available for new projects</span>
                 </div>
-            </div>
-            <div class="skill-category">
-                <div class="skill-icon">🗄️</div>
-                <h3>Database & Storage</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">Query Optimization</span>
-                    <span class="skill-tag">Schema Design</span>
-                    <span class="skill-tag">Data Validation</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <div class="skill-icon">🤖</div>
-                <h3>AI Integration</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">TensorFlow</span>
-                    <span class="skill-tag">Model Serving</span>
-                    <span class="skill-tag">FastAPI Bridge</span>
-                    <span class="skill-tag">Image Processing</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <div class="skill-icon">📡</div>
-                <h3>IoT Systems</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Sensor Networks</span>
-                    <span class="skill-tag">Camera Towers</span>
-                    <span class="skill-tag">Data Pipelines</span>
-                    <span class="skill-tag">Real-time Processing</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <div class="skill-icon">🔌</div>
-                <h3>API Architecture</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">GET/POST APIs</span>
-                    <span class="skill-tag">Mobile Integration</span>
-                    <span class="skill-tag">Embedded Systems</span>
-                    <span class="skill-tag">Base64 Images</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <div class="skill-icon">🚀</div>
-                <h3>Deployment & DevOps</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Linux Servers</span>
-                    <span class="skill-tag">Hostinger</span>
-                    <span class="skill-tag">Git</span>
-                    <span class="skill-tag">Cron Jobs</span>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="section-header">
-            <p class="section-tag">Featured Work</p>
-            <h2 class="section-title">Production Systems</h2>
-            <p class="section-desc">
-                Real-world systems designed for reliability, scale, and practical impact.
-            </p>
-        </div>
+                <h1 id="intro-heading">
+                    <span class="hero-line"><span>Backend Engineer</span></span>
+                    <span class="hero-line"><span>Building <span class="hero-highlight">Production Systems</span></span></span>
+                </h1>
 
-        <a href="qrdan.html" class="project-card-link">
-        <div class="project-card">
-            <div class="project-header">
-                <div class="project-badge">
-                    <span>●</span> Production System
-                </div>
-                <h3 class="project-title">
-                    Smart Agriculture Platform
-                    <span class="arabic">(qrdan)</span>
-                    <span class="view-project-hint">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
+                <p class="hero-subtitle hero-fade">
+                    <span class="visually-hidden">I’m Abdallah Adel — I architect and build scalable backend systems, IoT pipelines, and AI-integrated platforms for real-world applications.</span>
+                    <span aria-hidden="true">I’m Abdallah Adel — I architect and build scalable backend systems for
+                        <span class="rotator" data-rotator>
+                            <span class="rotator-word is-active">real-world web apps.</span>
+                            <span class="rotator-word">AI &amp; RAG platforms.</span>
+                            <span class="rotator-word">IoT sensor pipelines.</span>
+                            <span class="rotator-word">multi-tenant services.</span>
+                        </span>
                     </span>
-                </h3>
-                <p class="project-desc">
-                    A comprehensive precision agriculture backend managing farms divided into sectors, 
-                    processing IoT sensor data, running AI-powered disease detection, and controlling 
-                    smart irrigation — all through a unified API layer.
                 </p>
-            </div>
-            <div class="project-body">
-                <div class="project-features">
-                    <h4>Core Capabilities</h4>
-                    <ul class="feature-list">
-                        <li>Farm management with sector-based data organization</li>
-                        <li>IoT sensor integration (N, P, K, humidity, rainfall)</li>
-                        <li>Camera image processing for disease detection</li>
-                        <li>AI model integration via FastAPI for:
-                            <br><em style="color: var(--text-muted); font-size: 0.9em;">• Rust • Septoria blotch • Powdery mildew • Aphids</em>
-                        </li>
-                        <li>Predictive alerts based on crop growth stages</li>
-                        <li>Automated treatment recommendations</li>
-                        <li>Smart irrigation control based on soil & weather</li>
-                        <li>Complete API for mobile & embedded devices</li>
-                    </ul>
+
+                <div class="actions hero-cta hero-fade">
+                    <a class="button button-primary hero-btn-primary" data-magnetic href="#projects">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 5v14M5 12l7 7 7-7"/>
+                        </svg>
+                        View Projects
+                    </a>
+                    <a class="button button-outline" data-magnetic href="#contact">Get In Touch <span aria-hidden="true">↗</span></a>
+                    <a class="button button-ghost" href="Abdallah-Adel-Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="project-architecture">
-                    <h4>System Architecture</h4>
-                    <div class="architecture-diagram">
-                        <div class="arch-node">
-                            <div class="arch-icon">📡</div>
-                            <div>
-                                <div class="arch-label">IoT Sensors & Cameras</div>
-                                <div class="arch-sublabel">Data collection layer</div>
-                            </div>
-                        </div>
-                        <div class="arch-node">
-                            <div class="arch-icon">⚙️</div>
-                            <div>
-                                <div class="arch-label">Laravel API Gateway</div>
-                                <div class="arch-sublabel">Request handling & validation</div>
-                            </div>
-                        </div>
-                        <div class="arch-node">
-                            <div class="arch-icon">🧠</div>
-                            <div>
-                                <div class="arch-label">FastAPI + TensorFlow</div>
-                                <div class="arch-sublabel">AI prediction service</div>
-                            </div>
-                        </div>
-                        <div class="arch-node">
-                            <div class="arch-icon">🗄️</div>
-                            <div>
-                                <div class="arch-label">MySQL Database</div>
-                                <div class="arch-sublabel">Persistent storage</div>
-                            </div>
-                        </div>
-                        <div class="arch-node">
-                            <div class="arch-icon">📱</div>
-                            <div>
-                                <div class="arch-label">Mobile & Web Clients</div>
-                                <div class="arch-sublabel">User interface layer</div>
-                            </div>
-                        </div>
+
+                <div class="hero-telemetry hero-fade" data-telemetry aria-label="Featured backend architectures">
+                    <a class="telemetry-trace" data-telemetry-link href="#project-qrdan">
+                        <span class="telemetry-live" aria-hidden="true"></span>
+                        <span class="telemetry-method" data-telemetry-method>POST</span>
+                        <code class="telemetry-route" data-telemetry-route>/api/v1/sectors/classify</code>
+                        <span class="telemetry-sep" aria-hidden="true">→</span>
+                        <span class="telemetry-meta" data-telemetry-meta>Qrdan · 14 Disease Classes</span>
+                        <span class="telemetry-status">200 OK</span>
+                    </a>
+                    <div class="telemetry-dots" role="group" aria-label="Cycle backend endpoints">
+                        <button type="button" class="is-active" data-telemetry-step="0" aria-label="Qrdan classification endpoint"></button>
+                        <button type="button" data-telemetry-step="1" aria-label="DocuMind RAG endpoint"></button>
+                        <button type="button" data-telemetry-step="2" aria-label="Clinic OTP auth endpoint"></button>
+                        <button type="button" data-telemetry-step="3" aria-label="Sooq commerce endpoint"></button>
                     </div>
                 </div>
             </div>
-            <div class="project-tech">
-                <span class="project-tech-label">Built with:</span>
-                <span class="tech-badge">Laravel 11</span>
-                <span class="tech-badge">FastAPI</span>
-                <span class="tech-badge">TensorFlow</span>
-                <span class="tech-badge">MySQL</span>
-                <span class="tech-badge">REST API</span>
-            </div>
-        </div>
-        </a>
-    </section>
+        </section>
 
-    <!-- Tech Stack Section -->
-    <section id="stack" class="tech-stack-section">
-        <div style="max-width: 1200px; margin: 0 auto;">
-            <div class="section-header">
-                <p class="section-tag">Tech Stack</p>
-                <h2 class="section-title">Tools & Technologies</h2>
-            </div>
-            <div class="tech-grid">
-                <div class="tech-item">
-                    <div class="tech-item-icon">🐘</div>
-                    <div class="tech-item-name">PHP</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">🔴</div>
-                    <div class="tech-item-name">Laravel 11</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">⚡</div>
-                    <div class="tech-item-name">FastAPI</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">🐍</div>
-                    <div class="tech-item-name">Python</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">🧠</div>
-                    <div class="tech-item-name">TensorFlow</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">🐬</div>
-                    <div class="tech-item-name">MySQL</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">🐧</div>
-                    <div class="tech-item-name">Linux</div>
-                </div>
-                <div class="tech-item">
-                    <div class="tech-item-icon">📦</div>
-                    <div class="tech-item-name">Git</div>
+        <section id="about" class="shell section-band" aria-labelledby="about-heading">
+            <div class="section-layout" data-reveal>
+                <h2 id="about-heading">About</h2>
+                <div class="section-copy">
+                    <p class="lead">I’m a backend engineer and graduate of the Information Technology Institute’s Open Source track.</p>
+                    <p>I work with Laravel, Django, and Node.js to design APIs and data pipelines. Recent projects have involved multi-tenant document retrieval, mobile and embedded integrations, and precision agriculture.</p>
+                    <p>I pay particular attention to validation, how services behave when a dependency fails, and making systems easy for the next developer to maintain.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="contact-container">
-            <p class="section-tag" style="justify-content: center;">Get In Touch</p>
-            <h2 class="contact-title">Let's Build Something</h2>
-            <p class="contact-desc">
-                Looking for a backend engineer for your next project? 
-                I'm available for freelance work, contract positions, and interesting opportunities.
-            </p>
-            <div class="contact-links">
-                <a href="https://github.com/Abdallahadel2004" target="_blank" class="contact-link">
-                    <span class="contact-link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                    </span>
-                    GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/abdallah-adel-92901722a/" target="_blank" class="contact-link">
-                    <span class="contact-link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                        </svg>
-                    </span>
-                    LinkedIn
-                </a>
+        <section id="skills" class="shell section-band" aria-labelledby="skills-heading">
+            <span id="stack" class="anchor-offset" aria-hidden="true"></span>
+            <div class="section-layout" data-reveal>
+                <h2 id="skills-heading">Skills</h2>
+                <div class="skill-grid" data-stagger>
+                    <div class="skill-group">
+                        <h3>Backend &amp; APIs</h3>
+                        <p>PHP, Laravel, Python, Django REST Framework, FastAPI, Node.js, Express, JWT, Sanctum, OpenAPI</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Data &amp; infrastructure</h3>
+                        <p>SQL, MySQL, MongoDB, Redis, SQLite, BullMQ, Docker, Linux, GitHub Actions, Hostinger</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>AI &amp; connected systems</h3>
+                        <p>Retrieval-augmented generation, LLM integration, TensorFlow model serving, sensor ingestion, camera pipelines</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Frontend &amp; testing</h3>
+                        <p>TypeScript, JavaScript, React, Next.js, Vue.js, Angular, RxJS, HTML, CSS, Vitest, PHPUnit</p>
+                    </div>
+                </div>
             </div>
-            <a href="mailto:your.email@example.com" class="contact-email">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                </svg>
-                abdallahadel20000p@gmail.com
-            </a>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <p class="footer-text">
-            <span>&lt;/&gt;</span> Built by Abdallah Adel 
-        </p>
+        <section id="projects" class="shell section-band" aria-labelledby="projects-heading">
+            <div class="section-heading" data-reveal>
+                <h2 id="projects-heading">Projects</h2>
+                <p>Work across AI, agriculture, healthcare, and commerce.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article id="project-qrdan" class="project-card project-featured project-wide" data-reveal>
+                    <div class="project-media qrdan-preview">
+                        <img class="qrdan-secondary" src="qrdan%20app%20images/qrdan/5.jpeg" width="720" height="1600" loading="lazy" alt="Qrdan crop reports screen">
+                        <img class="qrdan-primary" src="qrdan%20app%20images/qrdan/3.jpeg" width="720" height="1600" loading="lazy" alt="Qrdan farm monitoring dashboard">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-context">B.Sc. graduation project</p>
+                        <h3>Qrdan</h3>
+                        <p>I built the backend for a precision agriculture app that helps farmers track field conditions, identify wheat disease, and manage irrigation. The API serves 20 routes and connects sector-level sensor data to an image classifier with 14 disease and health classes.</p>
+                        <p class="project-result">Top 5 at the ULTIMATE Academy Hackathon · EGP 5,000 prize</p>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Laravel 11</li><li>FastAPI</li><li>TensorFlow</li><li>MySQL</li><li>Sanctum</li>
+                        </ul>
+                        <div class="actions project-links">
+                            <a class="button button-primary" data-magnetic href="qrdan.html">Read the case study <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://github.com/Abdallahadel2004/Qrdan" aria-label="GitHub for Qrdan">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project-documind" class="project-card" data-reveal>
+                    <div class="project-media">
+                        <img src="assets/projects/documind.jpg" width="1200" height="750" loading="lazy" alt="DocuMind AI landing page with a sample answer and its verified source">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-context">ITI graduation project</p>
+                        <h3>DocuMind AI</h3>
+                        <p>I helped build an Arabic and English document assistant with per-organization isolation and citations. I integrated OpenAI, Groq, and AWS Bedrock failover and kept answers grounded in uploaded documents.</p>
+                        <p class="project-result">113 commits to the team repository</p>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>TypeScript</li><li>Next.js</li><li>Express</li><li>MongoDB</li><li>Redis</li><li>BullMQ</li><li>Docker</li>
+                        </ul>
+                        <div class="actions project-links">
+                            <a class="text-link" href="https://github.com/mahmoudrabbas/documind-ai" aria-label="Team GitHub for DocuMind AI">Team GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://documind-ai-app.vercel.app/login" aria-label="Live sign-in for DocuMind AI">Live sign-in <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project-clinic" class="project-card" data-reveal>
+                    <div class="project-media">
+                        <img src="assets/projects/clinic.jpg" width="1200" height="760" loading="lazy" alt="CarePulse clinic portal landing page with appointment and account options">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-context">Healthcare application</p>
+                        <h3>Clinic Management Application</h3>
+                        <p>I built scheduling, appointment, and medical-record workflows for doctors, patients, and admins. The REST API covers 10 resources across 12 models, with JWT, Google sign-in, and one-time passcode verification.</p>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>React</li><li>Django REST Framework</li><li>SQLite</li><li>JWT</li>
+                        </ul>
+                        <div class="actions project-links">
+                            <a class="text-link" href="https://github.com/Abdallahadel2004/Django-Clinic">Backend GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://github.com/Abdallahadel2004/Medical_react_app">Frontend GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://medical-react-app-gray.vercel.app/">Live frontend <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project-sooq" class="project-card project-wide project-wide-reverse" data-reveal>
+                    <div class="project-media">
+                        <img src="assets/projects/angular.jpg" width="1200" height="760" loading="lazy" alt="Sooq Angular storefront homepage with product search and a camera promotion">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-context">Full-stack e-commerce platform</p>
+                        <h3>Sooq E-Commerce (Angular &amp; API)</h3>
+                        <p>I built the 22-endpoint multi-vendor Express and MongoDB REST API for customers, sellers, and admins, and contributed cart, checkout, wishlist, product comparison, chatbot, and JWT route guards across the Angular storefront and dashboard.</p>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>PrimeNG</li><li>Express</li><li>MongoDB</li><li>JWT</li><li>Docker</li>
+                        </ul>
+                        <div class="actions project-links">
+                            <a class="text-link" href="https://github.com/Abdallahadel2004/E-commerce-project" aria-label="Backend GitHub for Sooq">Backend GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://github.com/mahmoudrabbas/angular-pro" aria-label="Frontend GitHub for Sooq Angular Storefront">Frontend GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://angular-pro-deploy.vercel.app/">Live storefront <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="shell section-band" aria-labelledby="experience-heading">
+            <div class="section-layout" data-reveal>
+                <h2 id="experience-heading">Experience</h2>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-card">
+                            <div class="timeline-body">
+                                <p class="timeline-date"><time datetime="2025-10">Oct 2025</time> – <time datetime="2026-08">Aug 2026</time></p>
+                                <h3>Professional Training Program, Open Source Track</h3>
+                                <p class="timeline-org">Information Technology Institute (ITI)</p>
+                                <p>Built REST APIs in Laravel, Django, and Express and worked in Agile teams using GitHub code review. Delivered DocuMind AI as the capstone project.</p>
+                            </div>
+                            <div class="timeline-media">
+                                <img src="assets/iti.jpeg" width="1086" height="1448" loading="lazy" alt="Abdallah Adel at the Information Technology Institute and Creativa hub">
+                            </div>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-card">
+                            <div class="timeline-body">
+                                <p class="timeline-date"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-05">May 2025</time></p>
+                                <h3>B.Sc. in Computer Science</h3>
+                                <p class="timeline-org">Nahda University · GPA 3.6 / 4.0</p>
+                                <p>Built Qrdan as my graduation project and competed in the regional ICPC with my university team.</p>
+                            </div>
+                            <div class="timeline-media timeline-media-college">
+                                <img src="assets/college.jpeg" width="670" height="1280" loading="lazy" alt="Abdallah Adel at Nahda University holding his Qrdan graduation project certificate">
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="shell section-band contact-section" aria-labelledby="contact-heading">
+            <div class="contact-panel" data-reveal>
+                <div>
+                    <h2 id="contact-heading">Let’s work together</h2>
+                    <p>I’m open to backend engineering roles, contracts, and freelance projects.</p>
+                </div>
+                <div class="contact-actions">
+                    <a class="button button-primary" data-magnetic href="mailto:abdallah.adel.abdelgwad@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="https://github.com/Abdallahadel2004" aria-label="GitHub profile for Abdallah Adel">GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="https://www.linkedin.com/in/abdallah-adel-92901722a/">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <p>Abdallah Adel</p>
+            <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
     </footer>
-
-    <!-- Scroll Animation Script -->
-    <script src="script.js"></script>
 </body>
 </html>
-
